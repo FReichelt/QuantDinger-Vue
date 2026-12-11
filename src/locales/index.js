@@ -1,6 +1,7 @@
 import creditTopupMessages from './credit-topup'
 import factorLabMessages from './lang/factor-lab'
 import forthrightMessages from './lang/forthright'
+import capitalcomMessages from './lang/capitalcom'
 import advertisementMessages from './lang/advertisements'
 import researchTaskMessages from './lang/research-tasks'
 import Vue from 'vue'
@@ -97,6 +98,7 @@ function localeOverrides (lang) {
     ...(profileSecurityMessages[lang] || {}),
     ...(brokerAccountWorkspaceMessages[lang] || {}),
     ...(forthrightMessages[lang] || forthrightMessages['en-US']),
+    ...(capitalcomMessages[lang] || capitalcomMessages['en-US']),
     ...(strategyV2Messages[lang] || {}),
     ...(strategyLaunchMessages[lang] || {}),
     ...(fundamentalSyncMessages[lang] || {}),

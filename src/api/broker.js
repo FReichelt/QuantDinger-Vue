@@ -56,6 +56,7 @@ const ENDPOINTS = {
     order: '/api/tiger/order'
   },
   forthright: Object.fromEntries(['accounts', 'status', 'connect', 'disconnect', 'account', 'positions', 'orders', 'fills', 'order'].map(path => [path, `/api/forthright/${path}`])),
+  capitalcom: Object.fromEntries(['accounts', 'status', 'connect', 'disconnect', 'account', 'positions', 'orders', 'fills', 'order'].map(path => [path, `/api/capitalcom/${path}`])),
   webull: {
     accounts: '/api/webull/accounts',
     status: '/api/webull/status',
@@ -135,10 +136,11 @@ export const broker = {
   alpaca: makeBrokerClient('alpaca'),
   tiger: makeBrokerClient('tiger'),
   forthright: makeBrokerClient('forthright'),
-  webull: makeBrokerClient('webull')
+  webull: makeBrokerClient('webull'),
+  capitalcom: makeBrokerClient('capitalcom')
 }
 
-export const BROKER_IDS = ['alpaca', 'forthright', 'tiger', 'webull', 'ibkr']
+export const BROKER_IDS = ['alpaca', 'forthright', 'tiger', 'webull', 'ibkr', 'capitalcom']
 
 /**
  * Static descriptor for each broker (logo color, market focus, connect form
@@ -180,6 +182,15 @@ export const BROKER_META = {
     accent: '#18a0fb',
     markets: ['USStock'],
     badges: ['direct_openapi', 'sandbox_available'],
+    cloudFriendly: true
+  },
+  capitalcom: {
+    id: 'capitalcom',
+    icon: 'line-chart',
+    color: '#0a8f7d',
+    accent: '#30c5a8',
+    markets: ['Forex'],
+    badges: ['rest_api', 'cfd', 'demo_available'],
     cloudFriendly: true
   }
 }

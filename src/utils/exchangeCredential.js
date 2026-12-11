@@ -10,7 +10,8 @@ export const CRYPTO_EXCHANGE_DISPLAY_NAMES = {
   ibkr: 'IBKR',
   tiger: 'Tiger Brokers',
   forthright: 'Forthright',
-  webull: 'Webull'
+  webull: 'Webull',
+  capitalcom: 'Capital.com'
 }
 
 export const CRYPTO_EXCHANGE_IDS = new Set([
@@ -33,6 +34,11 @@ export const US_STOCK_EXCHANGE_IDS = new Set([
 export const HK_STOCK_EXCHANGE_IDS = new Set([
   'tiger',
   'forthright'
+])
+
+/** FX and metal CFDs (netted long/short accounts). */
+export const FOREX_EXCHANGE_IDS = new Set([
+  'capitalcom'
 ])
 
 export const QUICK_TRADE_EXCHANGE_IDS = new Set([
@@ -66,7 +72,7 @@ function liveExecutionMarket (manifest) {
     ? [...new Set(manifest.markets.map(value => String(value || '').trim()).filter(Boolean))]
     : []
   if (markets.length !== 1) return ''
-  return ['Crypto', 'USStock', 'HKStock'].includes(markets[0]) ? markets[0] : ''
+  return ['Crypto', 'USStock', 'HKStock', 'Forex'].includes(markets[0]) ? markets[0] : ''
 }
 
 /**
@@ -84,6 +90,7 @@ export function credentialMatchesLiveStrategy (manifest, exchangeId, accountType
   if (market === 'Crypto') return CRYPTO_EXCHANGE_IDS.has(normalizedExchangeId)
   if (market === 'USStock') return US_STOCK_EXCHANGE_IDS.has(normalizedExchangeId)
   if (market === 'HKStock') return HK_STOCK_EXCHANGE_IDS.has(normalizedExchangeId)
+  if (market === 'Forex') return FOREX_EXCHANGE_IDS.has(normalizedExchangeId)
   return false
 }
 

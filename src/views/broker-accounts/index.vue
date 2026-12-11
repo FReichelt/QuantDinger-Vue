@@ -153,7 +153,7 @@ import AdvertisementSlot from '@/components/AdvertisementSlot.vue'
 import { baseMixin } from '@/store/app-mixin'
 import { normalizeEnabledTradingVenues } from '@/utils/tradingVenueConfig'
 
-const ALL_TRADING_VENUE_IDS = ['alpaca', 'ibkr', 'tiger', 'webull', 'forthright', 'binance', 'okx', 'bybit', 'bitget', 'gate', 'htx']
+const ALL_TRADING_VENUE_IDS = ['alpaca', 'ibkr', 'tiger', 'webull', 'forthright', 'capitalcom', 'binance', 'okx', 'bybit', 'bitget', 'gate', 'htx']
 
 const CRYPTO_PROVIDERS = [
   { id: 'binance', name: 'Binance', color: '#f0b90b' },

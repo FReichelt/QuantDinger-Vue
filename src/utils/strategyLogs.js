@@ -38,7 +38,7 @@ const legacyExchangeError = text => {
   const isWrapped = /^(?:exchange order failed|unexpected order error|auto-stopped|leverage or margin-mode setup failed|exchange client creation failed|(?:ibkr|alpaca|tiger|webull|forthright) order (?:failed|exception|rejected)\b)/i.test(text)
   if (!isWrapped) return null
   const rule = EXCHANGE_ERROR_RULES.find(([, pattern]) => pattern.test(text))
-  const exchange = ['binance', 'okx', 'gate', 'bybit', 'bitget', 'htx', 'alpaca', 'ibkr', 'tiger', 'webull', 'forthright'].find(value => lower.includes(value)) || 'exchange'
+  const exchange = ['binance', 'okx', 'gate', 'bybit', 'bitget', 'htx', 'alpaca', 'ibkr', 'tiger', 'webull', 'forthright', 'capitalcom'].find(value => lower.includes(value)) || 'exchange'
   const context = text.match(/^[^(]+\(([^)]+)\)/)?.[1] || text.match(/^Leverage or margin-mode setup failed for\s+([^:]+)/i)?.[1] || ''
   return {
     category: rule?.[0] || 'exchange_rejected',

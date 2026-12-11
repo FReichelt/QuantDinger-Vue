@@ -42,6 +42,17 @@ test('Hong Kong stock strategies use Tiger credentials', () => {
   assert.equal(credentialMatchesLiveStrategy(manifest, 'alpaca'), false)
 })
 
+test('Forex strategies use Capital.com CFD credentials', () => {
+  const manifest = { strategyType: 'cta', markets: ['Forex'] }
+  assert.equal(supportsLiveExecutionMode(manifest), true)
+  assert.equal(credentialMatchesLiveStrategy(manifest, 'capitalcom'), true)
+  assert.equal(credentialMatchesLiveStrategy(manifest, 'CapitalCom'), true)
+  for (const exchangeId of ['binance', 'alpaca', 'ibkr', 'tiger']) {
+    assert.equal(credentialMatchesLiveStrategy(manifest, exchangeId), false)
+  }
+  assert.equal(credentialMatchesLiveStrategy({ markets: ['USStock'] }, 'capitalcom'), false)
+})
+
 test('mixed and unsupported markets remain signal-only', () => {
   for (const manifest of [
     { strategyType: 'portfolio', markets: ['Crypto', 'USStock'] },

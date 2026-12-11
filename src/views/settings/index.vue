@@ -3038,7 +3038,7 @@ export default {
     },
 
     tradingVenueGroups (item) {
-      const brokerIds = new Set(['alpaca', 'ibkr', 'tiger', 'webull', 'forthright'])
+      const brokerIds = new Set(['alpaca', 'ibkr', 'tiger', 'webull', 'forthright', 'capitalcom'])
       const options = this.getSelectOptions(item)
       const rows = options.map(option => {
         const id = String(option.value || '').trim().toLowerCase()

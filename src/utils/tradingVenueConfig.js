@@ -4,6 +4,7 @@ export const DEFAULT_TRADING_VENUE_IDS = Object.freeze([
   'tiger',
   'forthright',
   'webull',
+  'capitalcom',
   'binance',
   'okx',
   'bybit',

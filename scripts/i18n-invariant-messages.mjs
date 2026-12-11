@@ -5,6 +5,9 @@ import { nativeSharedMessages } from './i18n-native-shared-messages.mjs'
 const shared = {
   'brokerAccounts.forthright.name': 'Forthright',
   'settings.venues.name.forthright': 'Forthright',
+  'brokerAccounts.capitalcom.name': 'Capital.com',
+  'settings.venues.name.capitalcom': 'Capital.com',
+  'brokerAccounts.badges.cfd': 'CFD',
   'aiToken.errorModelRate': '{model} · {field}: {reason}',
   'aiToken.sourceCost': '{value} USD/M-Token',
   'fastAnalysis.unit.bps': 'bps',
@@ -42,7 +45,9 @@ const local = {
     'strategyBuilder.spot': 'Spot',
     'strategyBuilder.swap': 'Perpetual',
     'strategyBuilder.long': 'Long',
-    'strategyBuilder.short': 'Short'
+    'strategyBuilder.short': 'Short',
+    'brokerAccounts.capitalcom.demo': 'Demo',
+    'brokerAccounts.capitalcom.live': 'Live'
   },
   'fr-FR': {
     'aiToken.effort_minimal': 'Minimal',
