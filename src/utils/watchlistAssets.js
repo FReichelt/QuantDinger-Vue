@@ -1,5 +1,5 @@
 export function watchlistMarketCounts (rows = []) {
-  const order = ['Crypto', 'USStock', 'HKStock', 'CNStock', 'Forex', 'Futures', 'MOEX']
+  const order = ['Crypto', 'USStock', 'HKStock', 'CNStock', 'Forex', 'CFD', 'Futures', 'MOEX']
   const counts = new Map()
   for (const item of rows) {
     if (item && item.market) counts.set(item.market, (counts.get(item.market) || 0) + 1)

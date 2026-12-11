@@ -78,7 +78,7 @@ export default {
   },
   computed: {
     orderedMarkets () {
-      const priority = ['Crypto', 'USStock', 'HKStock', 'CNStock', 'Forex', 'Futures', 'MOEX']
+      const priority = ['Crypto', 'USStock', 'HKStock', 'CNStock', 'Forex', 'CFD', 'Futures', 'MOEX']
       return priority.filter(value => this.markets.includes(value))
     },
     groups () { return groupWatchlistAssets(this.rows) }

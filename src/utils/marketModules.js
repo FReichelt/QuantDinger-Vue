@@ -3,7 +3,8 @@ import { getMarketModules } from '@/api/marketModules'
 export const FALLBACK_MARKET_MODULES = [
   { key: 'Crypto', label: 'Crypto', enabled: true, features: ['research', 'backtest', 'paper', 'live'] },
   { key: 'USStock', label: 'US Stocks', enabled: true, features: ['research', 'backtest', 'paper', 'live'] },
-  { key: 'Forex', label: 'Forex', enabled: true, features: ['research', 'backtest', 'paper', 'live'] }
+  { key: 'Forex', label: 'Forex', enabled: true, features: ['research', 'backtest', 'paper', 'live'] },
+  { key: 'CFD', label: 'CFDs', enabled: true, features: ['research', 'backtest', 'paper', 'live'] }
 ]
 
 export function toMarketOption (module) {

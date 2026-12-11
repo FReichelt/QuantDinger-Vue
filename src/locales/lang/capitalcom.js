@@ -1,4 +1,4 @@
-// Capital.com CFD broker (FX and metals).
+// Capital.com CFD broker (FX, metals and index CFDs).
 const enUS = {
   'brokerAccounts.capitalcom.name': 'Capital.com',
   'brokerAccounts.capitalcom.namePh': 'e.g. Capital.com Demo',
@@ -16,7 +16,7 @@ const enUS = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'Broker-side stops can close a position without a QuantDinger signal. Leave off unless you want that.',
   'brokerAccounts.capitalcom.hedgingNotice': 'Turn hedging mode off in your Capital.com settings first. Demo and live use different API keys.',
   'brokerAccounts.capitalcom.liveWarning': 'Live trades real money with leveraged CFDs. Test your strategy on Demo first.',
-  'brokerAccounts.capitalcom.helpText': 'Trades FX pairs and gold/silver as CFDs via the Capital.com REST API (market orders, long and short). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'Trades FX pairs, gold/silver and index CFDs such as US100 or DE40 via the Capital.com REST API (market orders, long and short). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Open Capital.com API documentation →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com rejected the login. Check API key, login e-mail, API key password and the Demo/Live selection.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'Hedging mode is enabled on this Capital.com account. Turn it off in the Capital.com settings and connect again.',
@@ -27,7 +27,16 @@ const enUS = {
   'brokerAccounts.badges.demo_available': 'Demo account',
   'brokerAccounts.market.Forex': 'Forex & metals',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'FX and metal CFDs, long and short'
+  'settings.venues.desc.capitalcom': 'FX, metal and index CFDs, long and short',
+  'brokerAccounts.market.CFD': 'CFDs',
+  'dashboard.analysis.market.CFD': 'CFDs',
+  'dashboard.indicator.market.CFD': 'CFDs',
+  'community.market.CFD': 'CFDs',
+  'universeManager.market.CFD': 'CFDs',
+  'settings.marketCatalog.market.CFD': 'CFDs',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Capital.com CFD data',
+  'settings.research.market.capitalcomDesc': 'Required for the CFD market: candles and quotes come from Capital.com. A demo-account API key is enough; it never places orders.'
 }
 
 const deDE = {
@@ -47,7 +56,7 @@ const deDE = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'Broker-seitige Stops können eine Position ohne QuantDinger-Signal schließen. Nur aktivieren, wenn du das willst.',
   'brokerAccounts.capitalcom.hedgingNotice': 'Schalte zuerst den Hedging-Modus in den Capital.com-Einstellungen aus. Demo und Live haben unterschiedliche API-Schlüssel.',
   'brokerAccounts.capitalcom.liveWarning': 'Live handelt mit echtem Geld und gehebelten CFDs. Teste deine Strategie zuerst auf Demo.',
-  'brokerAccounts.capitalcom.helpText': 'Handelt Währungspaare sowie Gold/Silber als CFDs über die Capital.com REST-API (Market-Orders, long und short). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'Handelt Währungspaare, Gold/Silber und Index-CFDs wie US100 oder DE40 über die Capital.com REST-API (Market-Orders, long und short). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Capital.com API-Dokumentation öffnen →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com hat den Login abgelehnt. Prüfe API-Schlüssel, Login-E-Mail, API-Schlüssel-Passwort und die Auswahl Demo/Live.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'Auf diesem Capital.com-Konto ist der Hedging-Modus aktiv. Schalte ihn in den Capital.com-Einstellungen aus und verbinde erneut.',
@@ -58,7 +67,16 @@ const deDE = {
   'brokerAccounts.badges.demo_available': 'Demokonto',
   'brokerAccounts.market.Forex': 'Forex & Metalle',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'Devisen- und Metall-CFDs, long und short'
+  'settings.venues.desc.capitalcom': 'Devisen-, Metall- und Index-CFDs, long und short',
+  'brokerAccounts.market.CFD': 'CFDs',
+  'dashboard.analysis.market.CFD': 'CFDs',
+  'dashboard.indicator.market.CFD': 'CFDs',
+  'community.market.CFD': 'CFDs',
+  'universeManager.market.CFD': 'CFDs',
+  'settings.marketCatalog.market.CFD': 'CFDs',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Capital.com CFD-Daten',
+  'settings.research.market.capitalcomDesc': 'Erforderlich für den CFD-Markt: Kerzen und Kurse kommen von Capital.com. Ein API-Schlüssel eines Demokontos reicht; er platziert nie Orders.'
 }
 
 const zhCN = {
@@ -78,7 +96,7 @@ const zhCN = {
   'brokerAccounts.capitalcom.nativeProtectionHint': '券商端止损可能在没有 QuantDinger 信号的情况下平仓。如无需要请保持关闭。',
   'brokerAccounts.capitalcom.hedgingNotice': '请先在 Capital.com 设置中关闭对冲模式。模拟和实盘使用不同的 API 密钥。',
   'brokerAccounts.capitalcom.liveWarning': '实盘使用真实资金交易杠杆 CFD。请先在模拟环境测试策略。',
-  'brokerAccounts.capitalcom.helpText': '通过 Capital.com REST API 以 CFD 交易外汇及黄金/白银（市价单，可做多做空）。{docs}',
+  'brokerAccounts.capitalcom.helpText': '通过 Capital.com REST API 以 CFD 交易外汇、黄金/白银及 US100、DE40 等指数（市价单，可做多做空）。{docs}',
   'brokerAccounts.capitalcom.docsLabel': '查看 Capital.com API 文档 →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com 拒绝登录。请检查 API 密钥、登录邮箱、API 密钥密码以及模拟/实盘选择。',
   'brokerAccounts.capitalcom.hedgingModeEnabled': '该 Capital.com 账户已开启对冲模式。请在 Capital.com 设置中关闭后重新连接。',
@@ -89,7 +107,16 @@ const zhCN = {
   'brokerAccounts.badges.demo_available': '支持模拟账户',
   'brokerAccounts.market.Forex': '外汇与贵金属',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': '外汇与贵金属 CFD，可做多做空'
+  'settings.venues.desc.capitalcom': '外汇、贵金属与指数 CFD，可做多做空',
+  'brokerAccounts.market.CFD': '差价合约',
+  'dashboard.analysis.market.CFD': '差价合约',
+  'dashboard.indicator.market.CFD': '差价合约',
+  'community.market.CFD': '差价合约',
+  'universeManager.market.CFD': '差价合约',
+  'settings.marketCatalog.market.CFD': '差价合约',
+  'marketContext.product.cfd': '差价合约',
+  'settings.research.market.capitalcom': 'Capital.com 差价合约数据',
+  'settings.research.market.capitalcomDesc': 'CFD 市场必需：K 线与报价来自 Capital.com。模拟账户的 API 密钥即可，且不会下单。'
 }
 
 const zhTW = {
@@ -109,7 +136,7 @@ const zhTW = {
   'brokerAccounts.capitalcom.nativeProtectionHint': '券商端停損可能在沒有 QuantDinger 訊號的情況下平倉。如無需要請保持關閉。',
   'brokerAccounts.capitalcom.hedgingNotice': '請先在 Capital.com 設定中關閉對沖模式。模擬與實盤使用不同的 API 金鑰。',
   'brokerAccounts.capitalcom.liveWarning': '實盤以真實資金交易槓桿 CFD。請先在模擬環境測試策略。',
-  'brokerAccounts.capitalcom.helpText': '透過 Capital.com REST API 以 CFD 交易外匯及黃金/白銀（市價單，可做多做空）。{docs}',
+  'brokerAccounts.capitalcom.helpText': '透過 Capital.com REST API 以 CFD 交易外匯、黃金/白銀及 US100、DE40 等指數（市價單，可做多做空）。{docs}',
   'brokerAccounts.capitalcom.docsLabel': '查看 Capital.com API 文件 →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com 拒絕登入。請檢查 API 金鑰、登入電子郵件、API 金鑰密碼以及模擬/實盤選擇。',
   'brokerAccounts.capitalcom.hedgingModeEnabled': '此 Capital.com 帳戶已開啟對沖模式。請在 Capital.com 設定中關閉後重新連線。',
@@ -120,7 +147,16 @@ const zhTW = {
   'brokerAccounts.badges.demo_available': '支援模擬帳戶',
   'brokerAccounts.market.Forex': '外匯與貴金屬',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': '外匯與貴金屬 CFD，可做多做空'
+  'settings.venues.desc.capitalcom': '外匯、貴金屬與指數 CFD，可做多做空',
+  'brokerAccounts.market.CFD': '差價合約',
+  'dashboard.analysis.market.CFD': '差價合約',
+  'dashboard.indicator.market.CFD': '差價合約',
+  'community.market.CFD': '差價合約',
+  'universeManager.market.CFD': '差價合約',
+  'settings.marketCatalog.market.CFD': '差價合約',
+  'marketContext.product.cfd': '差價合約',
+  'settings.research.market.capitalcom': 'Capital.com 差價合約資料',
+  'settings.research.market.capitalcomDesc': 'CFD 市場必需：K 線與報價來自 Capital.com。模擬帳戶的 API 金鑰即可，且不會下單。'
 }
 
 const frFR = {
@@ -140,7 +176,7 @@ const frFR = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'Un stop côté courtier peut clôturer une position sans signal QuantDinger. Laissez désactivé sauf si vous le souhaitez.',
   'brokerAccounts.capitalcom.hedgingNotice': 'Désactivez d’abord le mode de couverture dans les paramètres Capital.com. Démo et réel utilisent des clés API différentes.',
   'brokerAccounts.capitalcom.liveWarning': 'Le mode réel négocie des CFD à effet de levier avec de l’argent réel. Testez d’abord votre stratégie en démo.',
-  'brokerAccounts.capitalcom.helpText': 'Négocie des paires de devises et l’or/l’argent en CFD via l’API REST de Capital.com (ordres au marché, achat et vente à découvert). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'Négocie des paires de devises, l’or/l’argent et des CFD sur indices comme US100 ou DE40 via l’API REST de Capital.com (ordres au marché, achat et vente à découvert). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Ouvrir la documentation API de Capital.com →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com a refusé la connexion. Vérifiez la clé API, l’e-mail, le mot de passe de la clé et le choix Démo/Réel.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'Le mode de couverture est activé sur ce compte Capital.com. Désactivez-le dans les paramètres puis reconnectez-vous.',
@@ -151,7 +187,16 @@ const frFR = {
   'brokerAccounts.badges.demo_available': 'Compte démo',
   'brokerAccounts.market.Forex': 'Forex et métaux',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'CFD sur devises et métaux, à l’achat et à la vente'
+  'settings.venues.desc.capitalcom': 'CFD sur devises, métaux et indices, à l’achat et à la vente',
+  'brokerAccounts.market.CFD': 'CFD',
+  'dashboard.analysis.market.CFD': 'CFD',
+  'dashboard.indicator.market.CFD': 'CFD',
+  'community.market.CFD': 'CFD',
+  'universeManager.market.CFD': 'CFD',
+  'settings.marketCatalog.market.CFD': 'CFD',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Données CFD Capital.com',
+  'settings.research.market.capitalcomDesc': 'Requis pour le marché CFD : bougies et cotations proviennent de Capital.com. Une clé API de compte démo suffit ; elle ne passe jamais d’ordres.'
 }
 
 const jaJP = {
@@ -171,7 +216,7 @@ const jaJP = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'ブローカー側のストップは QuantDinger のシグナルなしでポジションを決済することがあります。必要な場合のみ有効にしてください。',
   'brokerAccounts.capitalcom.hedgingNotice': '先に Capital.com の設定でヘッジモードをオフにしてください。デモと本番では API キーが異なります。',
   'brokerAccounts.capitalcom.liveWarning': '本番では実際の資金でレバレッジ CFD を取引します。まずデモで戦略を検証してください。',
-  'brokerAccounts.capitalcom.helpText': 'Capital.com REST API を通じて通貨ペアと金・銀を CFD で取引します（成行注文、ロング・ショート対応）。{docs}',
+  'brokerAccounts.capitalcom.helpText': 'Capital.com REST API を通じて通貨ペア、金・銀、US100 や DE40 などの株価指数を CFD で取引します（成行注文、ロング・ショート対応）。{docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Capital.com API ドキュメントを開く →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com がログインを拒否しました。API キー、メールアドレス、API キーのパスワード、デモ/本番の選択を確認してください。',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'この Capital.com アカウントではヘッジモードが有効です。設定でオフにしてから再接続してください。',
@@ -182,7 +227,16 @@ const jaJP = {
   'brokerAccounts.badges.demo_available': 'デモ口座あり',
   'brokerAccounts.market.Forex': 'FX・貴金属',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'FX・貴金属 CFD、ロングとショート'
+  'settings.venues.desc.capitalcom': 'FX・貴金属・株価指数 CFD、ロングとショート',
+  'brokerAccounts.market.CFD': 'CFD',
+  'dashboard.analysis.market.CFD': 'CFD',
+  'dashboard.indicator.market.CFD': 'CFD',
+  'community.market.CFD': 'CFD',
+  'universeManager.market.CFD': 'CFD',
+  'settings.marketCatalog.market.CFD': 'CFD',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Capital.com CFD データ',
+  'settings.research.market.capitalcomDesc': 'CFD 市場に必要：ローソク足と気配値は Capital.com から取得します。デモ口座の API キーで十分で、注文は出しません。'
 }
 
 const koKR = {
@@ -202,7 +256,7 @@ const koKR = {
   'brokerAccounts.capitalcom.nativeProtectionHint': '브로커 측 스톱은 QuantDinger 신호 없이 포지션을 청산할 수 있습니다. 원하는 경우에만 켜세요.',
   'brokerAccounts.capitalcom.hedgingNotice': '먼저 Capital.com 설정에서 헤지 모드를 끄세요. 데모와 실전은 서로 다른 API 키를 사용합니다.',
   'brokerAccounts.capitalcom.liveWarning': '실전은 실제 자금으로 레버리지 CFD를 거래합니다. 먼저 데모에서 전략을 테스트하세요.',
-  'brokerAccounts.capitalcom.helpText': 'Capital.com REST API로 통화쌍과 금/은을 CFD로 거래합니다(시장가 주문, 롱·숏 지원). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'Capital.com REST API로 통화쌍, 금/은 및 US100, DE40 같은 지수를 CFD로 거래합니다(시장가 주문, 롱·숏 지원). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Capital.com API 문서 열기 →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com이 로그인을 거부했습니다. API 키, 로그인 이메일, API 키 비밀번호와 데모/실전 선택을 확인하세요.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': '이 Capital.com 계정은 헤지 모드가 켜져 있습니다. 설정에서 끈 뒤 다시 연결하세요.',
@@ -213,7 +267,16 @@ const koKR = {
   'brokerAccounts.badges.demo_available': '데모 계정 지원',
   'brokerAccounts.market.Forex': '외환 및 귀금속',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': '외환 및 귀금속 CFD, 롱과 숏'
+  'settings.venues.desc.capitalcom': '외환, 귀금속 및 지수 CFD, 롱과 숏',
+  'brokerAccounts.market.CFD': 'CFD',
+  'dashboard.analysis.market.CFD': 'CFD',
+  'dashboard.indicator.market.CFD': 'CFD',
+  'community.market.CFD': 'CFD',
+  'universeManager.market.CFD': 'CFD',
+  'settings.marketCatalog.market.CFD': 'CFD',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Capital.com CFD 데이터',
+  'settings.research.market.capitalcomDesc': 'CFD 시장에 필요: 캔들과 시세는 Capital.com에서 가져옵니다. 데모 계좌 API 키로 충분하며 주문을 내지 않습니다.'
 }
 
 const ruRU = {
@@ -233,7 +296,7 @@ const ruRU = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'Стоп на стороне брокера может закрыть позицию без сигнала QuantDinger. Включайте только при необходимости.',
   'brokerAccounts.capitalcom.hedgingNotice': 'Сначала отключите режим хеджирования в настройках Capital.com. Для демо и реального счёта используются разные API-ключи.',
   'brokerAccounts.capitalcom.liveWarning': 'Реальный режим торгует CFD с плечом на настоящие деньги. Сначала проверьте стратегию на демо.',
-  'brokerAccounts.capitalcom.helpText': 'Торговля валютными парами и золотом/серебром в виде CFD через REST API Capital.com (рыночные ордера, лонг и шорт). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'Торговля валютными парами, золотом/серебром и CFD на индексы, например US100 или DE40, через REST API Capital.com (рыночные ордера, лонг и шорт). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Открыть документацию API Capital.com →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com отклонил вход. Проверьте API-ключ, e-mail, пароль API-ключа и выбор Демо/Реальный.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'На этом счёте Capital.com включён режим хеджирования. Отключите его в настройках и подключитесь снова.',
@@ -244,7 +307,16 @@ const ruRU = {
   'brokerAccounts.badges.demo_available': 'Демо-счёт',
   'brokerAccounts.market.Forex': 'Форекс и металлы',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'CFD на валюты и металлы, лонг и шорт'
+  'settings.venues.desc.capitalcom': 'CFD на валюты, металлы и индексы, лонг и шорт',
+  'brokerAccounts.market.CFD': 'CFD',
+  'dashboard.analysis.market.CFD': 'CFD',
+  'dashboard.indicator.market.CFD': 'CFD',
+  'community.market.CFD': 'CFD',
+  'universeManager.market.CFD': 'CFD',
+  'settings.marketCatalog.market.CFD': 'CFD',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Данные CFD Capital.com',
+  'settings.research.market.capitalcomDesc': 'Нужно для рынка CFD: свечи и котировки берутся из Capital.com. Достаточно API-ключа демо-счёта; он никогда не выставляет ордера.'
 }
 
 const arSA = {
@@ -264,7 +336,7 @@ const arSA = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'قد يغلق الوقف لدى الوسيط مركزًا دون إشارة من QuantDinger. اتركه معطلًا ما لم تكن تريد ذلك.',
   'brokerAccounts.capitalcom.hedgingNotice': 'أوقف وضع التحوط أولًا في إعدادات Capital.com. يستخدم الحساب التجريبي والحقيقي مفاتيح API مختلفة.',
   'brokerAccounts.capitalcom.liveWarning': 'الوضع الحقيقي يتداول عقود CFD بالرافعة بأموال حقيقية. اختبر استراتيجيتك على الحساب التجريبي أولًا.',
-  'brokerAccounts.capitalcom.helpText': 'يتداول أزواج العملات والذهب/الفضة كعقود CFD عبر واجهة REST الخاصة بـ Capital.com (أوامر سوق، شراء وبيع على المكشوف). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'يتداول أزواج العملات والذهب/الفضة وعقود المؤشرات مثل US100 أو DE40 عبر واجهة REST الخاصة بـ Capital.com (أوامر سوق، شراء وبيع على المكشوف). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'فتح وثائق API الخاصة بـ Capital.com ←',
   'brokerAccounts.capitalcom.authFailed': 'رفضت Capital.com تسجيل الدخول. تحقق من مفتاح API والبريد الإلكتروني وكلمة مرور المفتاح واختيار تجريبي/حقيقي.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'وضع التحوط مفعّل في حساب Capital.com هذا. أوقفه من الإعدادات ثم أعد الاتصال.',
@@ -275,7 +347,16 @@ const arSA = {
   'brokerAccounts.badges.demo_available': 'حساب تجريبي',
   'brokerAccounts.market.Forex': 'الفوركس والمعادن',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'عقود CFD على العملات والمعادن، شراء وبيع'
+  'settings.venues.desc.capitalcom': 'عقود CFD على العملات والمعادن والمؤشرات، شراء وبيع',
+  'brokerAccounts.market.CFD': 'عقود الفروقات',
+  'dashboard.analysis.market.CFD': 'عقود الفروقات',
+  'dashboard.indicator.market.CFD': 'عقود الفروقات',
+  'community.market.CFD': 'عقود الفروقات',
+  'universeManager.market.CFD': 'عقود الفروقات',
+  'settings.marketCatalog.market.CFD': 'عقود الفروقات',
+  'marketContext.product.cfd': 'عقود الفروقات',
+  'settings.research.market.capitalcom': 'بيانات عقود الفروقات من Capital.com',
+  'settings.research.market.capitalcomDesc': 'مطلوب لسوق عقود الفروقات: الشموع والأسعار من Capital.com. يكفي مفتاح API لحساب تجريبي، ولا يرسل أي أوامر.'
 }
 
 const thTH = {
@@ -295,7 +376,7 @@ const thTH = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'สต็อปฝั่งโบรกเกอร์อาจปิดสถานะโดยไม่มีสัญญาณจาก QuantDinger เปิดใช้เฉพาะเมื่อต้องการเท่านั้น',
   'brokerAccounts.capitalcom.hedgingNotice': 'ปิดโหมดเฮดจ์ในการตั้งค่า Capital.com ก่อน บัญชีทดลองและบัญชีจริงใช้คีย์ API ต่างกัน',
   'brokerAccounts.capitalcom.liveWarning': 'บัญชีจริงซื้อขาย CFD แบบมีเลเวอเรจด้วยเงินจริง ทดสอบกลยุทธ์บนบัญชีทดลองก่อน',
-  'brokerAccounts.capitalcom.helpText': 'ซื้อขายคู่สกุลเงินและทอง/เงินในรูปแบบ CFD ผ่าน REST API ของ Capital.com (คำสั่งตลาด ทั้งซื้อและขายชอร์ต) {docs}',
+  'brokerAccounts.capitalcom.helpText': 'ซื้อขายคู่สกุลเงิน ทอง/เงิน และ CFD ดัชนี เช่น US100 หรือ DE40 ผ่าน REST API ของ Capital.com (คำสั่งตลาด ทั้งซื้อและขายชอร์ต) {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'เปิดเอกสาร API ของ Capital.com →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com ปฏิเสธการเข้าสู่ระบบ ตรวจสอบคีย์ API อีเมล รหัสผ่านคีย์ API และการเลือกทดลอง/จริง',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'บัญชี Capital.com นี้เปิดโหมดเฮดจ์อยู่ ปิดในการตั้งค่าแล้วเชื่อมต่อใหม่',
@@ -306,7 +387,16 @@ const thTH = {
   'brokerAccounts.badges.demo_available': 'มีบัญชีทดลอง',
   'brokerAccounts.market.Forex': 'ฟอเร็กซ์และโลหะมีค่า',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'CFD สกุลเงินและโลหะมีค่า ทั้งซื้อและขาย'
+  'settings.venues.desc.capitalcom': 'CFD สกุลเงิน โลหะมีค่า และดัชนี ทั้งซื้อและขาย',
+  'brokerAccounts.market.CFD': 'CFD',
+  'dashboard.analysis.market.CFD': 'CFD',
+  'dashboard.indicator.market.CFD': 'CFD',
+  'community.market.CFD': 'CFD',
+  'universeManager.market.CFD': 'CFD',
+  'settings.marketCatalog.market.CFD': 'CFD',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'ข้อมูล CFD จาก Capital.com',
+  'settings.research.market.capitalcomDesc': 'จำเป็นสำหรับตลาด CFD: แท่งเทียนและราคามาจาก Capital.com ใช้คีย์ API ของบัญชีทดลองได้ และจะไม่ส่งคำสั่งซื้อขาย'
 }
 
 const viVN = {
@@ -326,7 +416,7 @@ const viVN = {
   'brokerAccounts.capitalcom.nativeProtectionHint': 'Lệnh dừng phía sàn có thể đóng vị thế mà không có tín hiệu QuantDinger. Chỉ bật khi bạn muốn.',
   'brokerAccounts.capitalcom.hedgingNotice': 'Hãy tắt chế độ phòng hộ trong cài đặt Capital.com trước. Tài khoản thử nghiệm và thực dùng khóa API khác nhau.',
   'brokerAccounts.capitalcom.liveWarning': 'Tài khoản thực giao dịch CFD đòn bẩy bằng tiền thật. Hãy thử chiến lược trên tài khoản thử nghiệm trước.',
-  'brokerAccounts.capitalcom.helpText': 'Giao dịch cặp tiền tệ và vàng/bạc dưới dạng CFD qua REST API của Capital.com (lệnh thị trường, mua và bán khống). {docs}',
+  'brokerAccounts.capitalcom.helpText': 'Giao dịch cặp tiền tệ, vàng/bạc và CFD chỉ số như US100 hoặc DE40 dưới dạng CFD qua REST API của Capital.com (lệnh thị trường, mua và bán khống). {docs}',
   'brokerAccounts.capitalcom.docsLabel': 'Mở tài liệu API của Capital.com →',
   'brokerAccounts.capitalcom.authFailed': 'Capital.com từ chối đăng nhập. Kiểm tra khóa API, email, mật khẩu khóa API và lựa chọn thử nghiệm/thực.',
   'brokerAccounts.capitalcom.hedgingModeEnabled': 'Tài khoản Capital.com này đang bật chế độ phòng hộ. Tắt trong cài đặt rồi kết nối lại.',
@@ -337,7 +427,16 @@ const viVN = {
   'brokerAccounts.badges.demo_available': 'Tài khoản thử nghiệm',
   'brokerAccounts.market.Forex': 'Ngoại hối và kim loại',
   'settings.venues.name.capitalcom': 'Capital.com',
-  'settings.venues.desc.capitalcom': 'CFD ngoại hối và kim loại, mua và bán'
+  'settings.venues.desc.capitalcom': 'CFD ngoại hối, kim loại và chỉ số, mua và bán',
+  'brokerAccounts.market.CFD': 'CFD',
+  'dashboard.analysis.market.CFD': 'CFD',
+  'dashboard.indicator.market.CFD': 'CFD',
+  'community.market.CFD': 'CFD',
+  'universeManager.market.CFD': 'CFD',
+  'settings.marketCatalog.market.CFD': 'CFD',
+  'marketContext.product.cfd': 'CFD',
+  'settings.research.market.capitalcom': 'Dữ liệu CFD Capital.com',
+  'settings.research.market.capitalcomDesc': 'Bắt buộc cho thị trường CFD: nến và giá lấy từ Capital.com. Khóa API của tài khoản thử nghiệm là đủ; khóa này không bao giờ đặt lệnh.'
 }
 
 export default {

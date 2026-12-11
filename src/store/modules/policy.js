@@ -16,16 +16,18 @@ const DEFAULT_POLICY = {
     htx: { Crypto: ['spot', 'swap'] },
     huobi: { Crypto: ['spot', 'swap'] },
     ibkr: { USStock: ['spot'] },
-    alpaca: { USStock: ['spot'] }
+    alpaca: { USStock: ['spot'] },
+    capitalcom: { Forex: ['spot'], CFD: ['spot'] }
   },
   long_only_brokers: ['alpaca', 'ibkr'],
   bot_type_markets: {
     grid: ['Crypto', 'Forex'],
     martingale: ['Crypto'],
-    dca: ['Crypto', 'Forex', 'USStock'],
-    trend: ['Crypto', 'Forex', 'USStock']
+    dca: ['CFD', 'Crypto', 'Forex', 'USStock'],
+    trend: ['CFD', 'Crypto', 'Forex', 'USStock']
   },
-  live_market_categories: ['Crypto', 'Forex', 'USStock']
+  live_market_categories: ['CFD', 'Crypto', 'Forex', 'USStock'],
+  spot_short_market_categories: ['CFD', 'Forex']
 }
 
 const STORAGE_KEY = 'quantdinger.broker-market-policy.v1'

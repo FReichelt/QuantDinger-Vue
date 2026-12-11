@@ -1,4 +1,4 @@
-const MARKET_PRIORITY = ['USStock', 'Crypto', 'HKStock', 'Forex', 'Futures', 'MOEX']
+const MARKET_PRIORITY = ['USStock', 'Crypto', 'HKStock', 'Forex', 'CFD', 'Futures', 'MOEX']
 
 const PRESETS = {
   USStock: [

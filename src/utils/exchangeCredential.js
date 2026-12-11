@@ -41,6 +41,11 @@ export const FOREX_EXCHANGE_IDS = new Set([
   'capitalcom'
 ])
 
+/** Index, commodity and other CFDs (netted long/short accounts). */
+export const CFD_EXCHANGE_IDS = new Set([
+  'capitalcom'
+])
+
 export const QUICK_TRADE_EXCHANGE_IDS = new Set([
   'binance',
   'okx',
@@ -72,7 +77,7 @@ function liveExecutionMarket (manifest) {
     ? [...new Set(manifest.markets.map(value => String(value || '').trim()).filter(Boolean))]
     : []
   if (markets.length !== 1) return ''
-  return ['Crypto', 'USStock', 'HKStock', 'Forex'].includes(markets[0]) ? markets[0] : ''
+  return ['Crypto', 'USStock', 'HKStock', 'Forex', 'CFD'].includes(markets[0]) ? markets[0] : ''
 }
 
 /**
@@ -91,6 +96,7 @@ export function credentialMatchesLiveStrategy (manifest, exchangeId, accountType
   if (market === 'USStock') return US_STOCK_EXCHANGE_IDS.has(normalizedExchangeId)
   if (market === 'HKStock') return HK_STOCK_EXCHANGE_IDS.has(normalizedExchangeId)
   if (market === 'Forex') return FOREX_EXCHANGE_IDS.has(normalizedExchangeId)
+  if (market === 'CFD') return CFD_EXCHANGE_IDS.has(normalizedExchangeId)
   return false
 }
 

@@ -2334,6 +2334,22 @@ export default {
           advancedKeys: ['TIINGO_TIMEOUT', 'AKSHARE_TIMEOUT']
         },
         {
+          key: 'capitalcom',
+          title: this.tOr('settings.research.market.capitalcom', 'Capital.com CFD data'),
+          description: this.tOr('settings.research.market.capitalcomDesc', 'Required for the CFD market: candles and quotes come from Capital.com. A demo-account API key is enough; it never places orders.'),
+          badge: this.tOr('settings.research.badge.optional', 'Optional'),
+          badgeColor: 'cyan',
+          icon: 'line-chart',
+          tone: 'forex',
+          keys: [
+            'CAPITALCOM_DATA_API_KEY',
+            'CAPITALCOM_DATA_IDENTIFIER',
+            'CAPITALCOM_DATA_PASSWORD',
+            'CAPITALCOM_DATA_FOR_FOREX'
+          ],
+          advancedKeys: ['CAPITALCOM_DATA_ENVIRONMENT', 'CAPITALCOM_DATA_SYMBOL_MAP']
+        },
+        {
           key: 'crypto',
           title: this.tOr('settings.research.market.crypto', 'Crypto data'),
           description: this.tOr('settings.research.market.cryptoDesc', 'Public exchange data works without a key. CoinGlass and CryptoQuant add derivatives and on-chain depth.'),

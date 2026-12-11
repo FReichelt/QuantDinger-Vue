@@ -2,6 +2,7 @@ const MARKET_NAMES = {
   cnstock: 'CNStock',
   crypto: 'Crypto',
   forex: 'Forex',
+  cfd: 'CFD',
   future: 'Futures',
   futures: 'Futures',
   hkstock: 'HKStock',

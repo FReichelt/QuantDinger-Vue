@@ -189,7 +189,7 @@ export const BROKER_META = {
     icon: 'line-chart',
     color: '#0a8f7d',
     accent: '#30c5a8',
-    markets: ['Forex'],
+    markets: ['Forex', 'CFD'],
     badges: ['rest_api', 'cfd', 'demo_available'],
     cloudFriendly: true
   }

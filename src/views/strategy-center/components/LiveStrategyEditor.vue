@@ -476,6 +476,14 @@ const MARKET_ACCOUNTING_CURRENCIES = {
   CNStock: 'CNY',
   AStock: 'CNY'
 }
+// Quote currencies of the seeded Capital.com index CFDs (backend: app/markets/cfd.py).
+const CFD_QUOTE_CURRENCIES = {
+  US500: 'USD',
+  US100: 'USD',
+  US30: 'USD',
+  DE40: 'EUR',
+  UK100: 'GBP'
+}
 const instrumentAccountingCurrency = (market, symbol, instrument = {}) => {
   const explicit = String(
     instrument.settlement_currency ||
@@ -490,6 +498,7 @@ const instrumentAccountingCurrency = (market, symbol, instrument = {}) => {
   const normalizedSymbol = String(symbol || '').replace(/^[^:]+:/, '').split('@')[0].trim().toUpperCase()
   if (normalizedSymbol.includes('/')) return normalizedSymbol.split('/').pop()
   if (String(market || '') === 'Forex' && /^[A-Z]{6}$/.test(normalizedSymbol)) return normalizedSymbol.slice(-3)
+  if (String(market || '') === 'CFD') return CFD_QUOTE_CURRENCIES[normalizedSymbol] || ''
   return ''
 }
 const DIRECTION_MODE_ALIASES = {
